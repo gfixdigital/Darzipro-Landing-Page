@@ -1,0 +1,6 @@
+{
+  "name": "Darzi Pro",
+  "description": "Premium multi-shop SaaS landing page for Darzi Pro - the ultimate digital tailor shop management platform. Features interactive measurement books, live order tracking simulation, staff payment managers, and waitlist early access.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
